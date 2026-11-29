@@ -4,12 +4,36 @@
   "description": "3D Interactive Websites Hub",
   "main": "server.js",
   "scripts": {
+    "dev": "vite --port 8080",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 8080",
     "start": "node server.js",
-    "dev": "node server.js",
     "serve": "node server.js",
-    "check": "node --check main.js && node --check server.js"
+    "check": "tsc --noEmit && node --check server.js"
   },
-  "keywords": ["3d", "threejs", "webgl", "portfolio"],
+  "keywords": [
+    "3d",
+    "threejs",
+    "webgl",
+    "portfolio"
+  ],
   "author": "Shivam Kumar Mehta",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
 }
