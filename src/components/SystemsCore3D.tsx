@@ -246,11 +246,17 @@ export function SystemsCore3D({ mode, reducedMotion }: SystemsCore3DProps) {
       <Canvas
         dpr={[1, 2]}
         camera={{ position: [0, 0.4, 4.6], fov: 42 }}
-        gl={{ antialias: true, alpha: false }}
+        gl={{
+          powerPreference: 'high-performance',
+          antialias: true,
+          alpha: false,
+          toneMapping: THREE.ACESFilmicToneMapping,
+          toneMappingExposure: 1.05
+        }}
         className="w-full h-full cursor-grab active:cursor-grabbing"
       >
         <ambientLight intensity={0.85} />
-        <directionalLight position={[4, 5, 4]} intensity={1.2} />
+        <directionalLight position={[4, 5, 4]} intensity={1.25} />
         <ShaderGradientBackdrop mode={mode} reducedMotion={reducedMotion} />
         <OrbitalRig mode={mode} reducedMotion={reducedMotion} />
         <OrbitControls
