@@ -34,7 +34,7 @@ export function Header({ activeNav, onSelectNav }: HeaderProps) {
             <span className="font-headline font-black text-base tracking-tight uppercase text-primary leading-tight">
               Shivam Kumar Mehta
             </span>
-            <span className="font-mono text-[10px] text-secondary font-bold uppercase tracking-widest">
+            <span className="font-mono text-xs text-secondary font-black uppercase tracking-wider">
               Systems &amp; AI Architect
             </span>
           </div>
@@ -61,7 +61,7 @@ export function Header({ activeNav, onSelectNav }: HeaderProps) {
 
       {/* Unified Common Navigation Bar (Identical on Mobile & Desktop) */}
       <nav
-        className="w-full px-4 lg:px-8 py-2 border-t border-primary/15 flex items-center gap-1.5 overflow-x-auto font-label text-xs uppercase tracking-wider font-semibold"
+        className="w-full px-4 lg:px-8 py-2 border-t border-primary/20 flex items-center gap-2 overflow-x-auto font-label text-xs sm:text-sm uppercase tracking-wider font-bold"
         id="top-nav-bar"
         aria-label="Primary navigation"
       >

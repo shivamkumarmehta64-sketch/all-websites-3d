@@ -170,7 +170,7 @@ export function FlagshipGrid({
                     >
                       {project.title}
                     </h3>
-                    <p className="font-body text-sm sm:text-base text-on-surface leading-relaxed mb-4">
+                    <p className="font-body text-base sm:text-lg text-on-surface font-medium leading-relaxed mb-4">
                       {project.description}
                     </p>
 
@@ -179,19 +179,19 @@ export function FlagshipGrid({
                         {project.specs.map((spec) => (
                           <div
                             key={spec.label}
-                            className="bg-surface-container p-3 border border-primary hover:bg-surface-bright transition-colors"
+                            className="bg-surface-container p-3.5 border-2 border-primary hover:bg-surface-bright transition-colors"
                           >
-                            <div className="font-mono text-[10px] text-on-surface-variant uppercase">
+                            <div className="font-mono text-xs text-on-surface-variant font-bold uppercase">
                               {spec.label}
                             </div>
-                            <div className="font-headline font-bold text-xl text-primary">{spec.value}</div>
+                            <div className="font-headline font-black text-xl lg:text-2xl text-primary">{spec.value}</div>
                           </div>
                         ))}
                       </div>
                     )}
 
                     {project.bullets && (
-                      <ul className="bg-surface-container p-3 border border-primary font-mono text-xs space-y-1.5 mb-2">
+                      <ul className="bg-surface-container p-3.5 border-2 border-primary font-mono text-xs sm:text-sm space-y-2 mb-3 font-semibold">
                         {project.bullets.map((b) => (
                           <li key={b} className="text-on-surface">
                             • {b}

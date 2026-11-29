@@ -30,22 +30,22 @@ export function MatrixSection() {
         <div className="border-4 border-primary shadow-[8px_8px_0px_#0B0F17] bg-surface-container-lowest overflow-x-auto">
           <table className="w-full text-left border-collapse min-w-[720px]">
             <thead>
-              <tr className="bg-primary text-background font-mono text-xs uppercase tracking-wider border-b-2 border-primary">
-                <th className="p-4 border-r border-background/20">Operational Domain</th>
-                <th className="p-4 border-r border-background/20">Core Toolchains &amp; Hardware</th>
-                <th className="p-4 border-r border-background/20">Verification / Standard</th>
-                <th className="p-4">Deterministic Metric</th>
+              <tr className="bg-primary text-background font-mono text-xs sm:text-sm uppercase tracking-wider border-b-2 border-primary">
+                <th className="p-4 border-r border-background/20 font-black">Operational Domain</th>
+                <th className="p-4 border-r border-background/20 font-black">Core Toolchains &amp; Hardware</th>
+                <th className="p-4 border-r border-background/20 font-black">Verification / Standard</th>
+                <th className="p-4 font-black">Deterministic Metric</th>
               </tr>
             </thead>
-            <tbody className="font-mono text-xs divide-y-2 divide-primary">
+            <tbody className="font-mono text-xs sm:text-sm divide-y-2 divide-primary">
               {MATRIX_ROWS.map((row) => (
                 <tr key={row.domain} className="hover:bg-primary-fixed/15 transition-colors group cursor-default">
-                  <td className="p-4 font-bold border-r-2 border-primary bg-surface-container group-hover:bg-primary-fixed group-hover:text-white transition-colors">
+                  <td className="p-4 font-black border-r-2 border-primary bg-surface-container group-hover:bg-primary-fixed group-hover:text-white transition-colors">
                     {row.domain}
                   </td>
-                  <td className="p-4 border-r-2 border-primary text-on-surface">{row.toolchain}</td>
-                  <td className="p-4 border-r-2 border-primary text-on-surface">{row.standard}</td>
-                  <td className={`p-4 font-bold ${row.highlight ? 'text-secondary' : 'text-primary'}`}>
+                  <td className="p-4 border-r-2 border-primary text-on-surface font-semibold">{row.toolchain}</td>
+                  <td className="p-4 border-r-2 border-primary text-on-surface font-semibold">{row.standard}</td>
+                  <td className={`p-4 font-black ${row.highlight ? 'text-secondary' : 'text-primary'}`}>
                     {row.metric}
                   </td>
                 </tr>
